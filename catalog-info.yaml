@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: kick-the-tires
+  annotations:
+    github.com/project-slug: brantian/kick-the-tires
+spec:
+  type: other
+  lifecycle: unknown
+  owner: Guests
